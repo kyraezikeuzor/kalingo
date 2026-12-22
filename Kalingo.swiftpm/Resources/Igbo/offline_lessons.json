@@ -1,0 +1,2565 @@
+[
+  {
+    "phrase_text_id": "4db4efef-b3c6-4023-8197-70fb613a2f3f",
+    "phrase_id": "2d404328-a51f-4cc7-a276-f960d4c910f3",
+    "category_slug": "greetings",
+    "category_name": "Greetings",
+    "english": "Good morning",
+    "igbo": "Isaalachi",
+    "storage_key": "audio/ig/4db4efef-b3c6-4023-8197-70fb613a2f3f/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.06,
+        "word": "Isela",
+        "start": 0.0
+      },
+      {
+        "end": 2.46,
+        "word": "chee",
+        "start": 1.06
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "94e4cc14-e7d2-4d1c-934d-05f25d19ccdc",
+    "phrase_id": "04dcbd6d-c010-4659-8f99-c56f30738832",
+    "category_slug": "greetings",
+    "category_name": "Greetings",
+    "english": "Good afternoon",
+    "igbo": "Ezigbo effife",
+    "storage_key": "audio/ig/94e4cc14-e7d2-4d1c-934d-05f25d19ccdc/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.98,
+        "word": "Èzí",
+        "start": 0.0
+      },
+      {
+        "end": 0.98,
+        "word": "gbò",
+        "start": 0.98
+      },
+      {
+        "end": 1.2,
+        "word": "ẹ̀fi",
+        "start": 0.98
+      },
+      {
+        "end": 1.7,
+        "word": "fe",
+        "start": 1.2
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "cdf75d2e-d318-4dd3-aa08-52b27eba90f3",
+    "phrase_id": "68a4e388-f0b0-4659-a769-32a95147aba7",
+    "category_slug": "greetings",
+    "category_name": "Greetings",
+    "english": "Good evening",
+    "igbo": "Saalachi",
+    "storage_key": "audio/ig/cdf75d2e-d318-4dd3-aa08-52b27eba90f3/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Sa",
+        "start": 0.0
+      },
+      {
+        "end": 0.0,
+        "word": "la",
+        "start": 0.0
+      },
+      {
+        "end": 1.88,
+        "word": "chee",
+        "start": 0.0
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "a2b277d5-1181-4a95-a762-327410091a86",
+    "phrase_id": "f0881a43-fd07-49e5-b2ad-0ff28a5d24f6",
+    "category_slug": "greetings",
+    "category_name": "Greetings",
+    "english": "How are you?",
+    "igbo": "Kedu ka gimere",
+    "storage_key": "audio/ig/a2b277d5-1181-4a95-a762-327410091a86/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.98,
+        "word": "Kẹ̀dú kà",
+        "start": 0
+      },
+      {
+        "end": 2.62,
+        "word": "gi mereh",
+        "start": 0.98
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "d675a1ca-684f-43b4-929f-14046f049ea6",
+    "phrase_id": "efdf7796-06e6-4635-a1b8-7d517a006c84",
+    "category_slug": "greetings",
+    "category_name": "Greetings",
+    "english": "I am fine",
+    "igbo": "Adim-nma",
+    "storage_key": "audio/ig/d675a1ca-684f-43b4-929f-14046f049ea6/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.42,
+        "word": "Àdì",
+        "start": 0.0
+      },
+      {
+        "end": 2.2,
+        "word": "mma",
+        "start": 1.42
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "4f7b5d94-b1dd-48af-85e9-308f2c3c2f5a",
+    "phrase_id": "a517f76e-9a0f-41ab-9c8c-b372366e4df8",
+    "category_slug": "greetings",
+    "category_name": "Greetings",
+    "english": "Welcome",
+    "igbo": "Nnoo",
+    "storage_key": "audio/ig/4f7b5d94-b1dd-48af-85e9-308f2c3c2f5a/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "N",
+        "start": 0.0
+      },
+      {
+        "end": 0.0,
+        "word": "n",
+        "start": 0.0
+      },
+      {
+        "end": 2.2,
+        "word": "noh",
+        "start": 0.0
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "fda3db23-3c8e-47a7-a13c-e1f4e59c3a01",
+    "phrase_id": "07c82831-e634-48f6-8795-110c7b7e1508",
+    "category_slug": "greetings",
+    "category_name": "Greetings",
+    "english": "Goodbye",
+    "igbo": "Ga emesia",
+    "storage_key": "audio/ig/fda3db23-3c8e-47a7-a13c-e1f4e59c3a01/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.8,
+        "word": "Gaye mese",
+        "start": 0.0
+      },
+      {
+        "end": 3.06,
+        "word": "ya",
+        "start": 1.8
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "8288c138-10f6-492c-8b51-96ea73de572e",
+    "phrase_id": "f84fd154-e622-424a-b9a3-3f7d0e05d0ab",
+    "category_slug": "greetings",
+    "category_name": "Greetings",
+    "english": "See you tomorrow",
+    "igbo": "Ka anyi fu echi",
+    "storage_key": "audio/ig/8288c138-10f6-492c-8b51-96ea73de572e/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Ka",
+        "start": 0.0
+      },
+      {
+        "end": 1.16,
+        "word": "anyi",
+        "start": 0.0
+      },
+      {
+        "end": 1.16,
+        "word": "fu eh",
+        "start": 1.16
+      },
+      {
+        "end": 2.02,
+        "word": "chee",
+        "start": 1.16
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "23bd091f-68ba-487f-96b3-1c7089da7a8b",
+    "phrase_id": "c1351721-02d8-4761-9aa9-5b51241e07a2",
+    "category_slug": "greetings",
+    "category_name": "Greetings",
+    "english": "What is your name?",
+    "igbo": "Gini bu aha gi",
+    "storage_key": "audio/ig/23bd091f-68ba-487f-96b3-1c7089da7a8b/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Gị",
+        "start": 0.0
+      },
+      {
+        "end": 1.08,
+        "word": "n’ibuwa",
+        "start": 0.0
+      },
+      {
+        "end": 1.28,
+        "word": "a",
+        "start": 1.08
+      },
+      {
+        "end": 2.8,
+        "word": "agịrị",
+        "start": 1.28
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "523758b0-bdf4-491c-9050-d5dc51f0c2e2",
+    "phrase_id": "49ac6953-8223-4356-a696-fb06eefc42f0",
+    "category_slug": "greetings",
+    "category_name": "Greetings",
+    "english": "My name is",
+    "igbo": "Aham bu",
+    "storage_key": "audio/ig/523758b0-bdf4-491c-9050-d5dc51f0c2e2/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "A",
+        "start": 0.0
+      },
+      {
+        "end": 0.92,
+        "word": "han",
+        "start": 0.0
+      },
+      {
+        "end": 2.62,
+        "word": "boo",
+        "start": 0.92
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "12e90ec8-4d2d-48de-b951-49b55a9a170e",
+    "phrase_id": "160b388e-9b3a-4839-a707-dfc3e1b7d897",
+    "category_slug": "everyday_conversations",
+    "category_name": "Everyday Conversations",
+    "english": "Please",
+    "igbo": "Biko",
+    "storage_key": "audio/ig/12e90ec8-4d2d-48de-b951-49b55a9a170e/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.0,
+        "word": "Bee",
+        "start": 0.0
+      },
+      {
+        "end": 2.0,
+        "word": "koo",
+        "start": 1
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "4768011e-d6bf-4be9-b166-b5dd68a70cb5",
+    "phrase_id": "07f01633-edb7-4713-8160-cd5130de4b01",
+    "category_slug": "everyday_conversations",
+    "category_name": "Everyday Conversations",
+    "english": "Thank you",
+    "igbo": "Dalu",
+    "storage_key": "audio/ig/4768011e-d6bf-4be9-b166-b5dd68a70cb5/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.66,
+        "word": "Dah",
+        "start": 0.0
+      },
+      {
+        "end": 1.94,
+        "word": "loo",
+        "start": 0.66
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "2c316479-6c70-4457-a3b9-8a019948e01e",
+    "phrase_id": "673b4156-4f71-4152-8256-ca15c85d2288",
+    "category_slug": "everyday_conversations",
+    "category_name": "Everyday Conversations",
+    "english": "I don't understand",
+    "igbo": "Ago aghi ihe",
+    "storage_key": "audio/ig/2c316479-6c70-4457-a3b9-8a019948e01e/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 2.08,
+        "word": "Àgò",
+        "start": 0.0
+      },
+      {
+        "end": 3.3,
+        "word": "aginyeh",
+        "start": 2.08
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "e6137982-3ed2-49f3-b8dd-ccfdeb09b8be",
+    "phrase_id": "4f7e80a6-36bc-4d47-8b57-d0df448093a7",
+    "category_slug": "everyday_conversations",
+    "category_name": "Everyday Conversations",
+    "english": "Can you repeat that?",
+    "igbo": "Inwere ike kwuo ihe ah?",
+    "storage_key": "audio/ig/e6137982-3ed2-49f3-b8dd-ccfdeb09b8be/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.9,
+        "word": "Ì were eekeh",
+        "start": 0.0
+      },
+      {
+        "end": 0.9,
+        "word": "kó",
+        "start": 0.9
+      },
+      {
+        "end": 2.96,
+        "word": "ìyá",
+        "start": 0.9
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "2ed96726-c446-40df-855d-cec73f10e0e6",
+    "phrase_id": "c25820f1-ab75-419f-9ae2-f846dbbbebb7",
+    "category_slug": "everyday_conversations",
+    "category_name": "Everyday Conversations",
+    "english": "Bring me",
+    "igbo": "Wetara m",
+    "storage_key": "audio/ig/2ed96726-c446-40df-855d-cec73f10e0e6/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 2.02,
+        "word": "Wetarram",
+        "start": 0.0
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "20b6e22f-bb88-4c0e-b138-378512c17167",
+    "phrase_id": "23011380-f621-4599-a5c5-f295aca7b1a1",
+    "category_slug": "everyday_conversations",
+    "category_name": "Everyday Conversations",
+    "english": "Give me the",
+    "igbo": "Yem",
+    "storage_key": "audio/ig/20b6e22f-bb88-4c0e-b138-378512c17167/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 2.12,
+        "word": "Yem!",
+        "start": 0.0
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "b9e7a4ab-d557-49e1-98c8-4acf53cc4374",
+    "phrase_id": "4a601742-1dd3-453a-9c6c-43aa60847626",
+    "category_slug": "everyday_conversations",
+    "category_name": "Everyday Conversations",
+    "english": "Yes",
+    "igbo": "Ya",
+    "storage_key": "audio/ig/b9e7a4ab-d557-49e1-98c8-4acf53cc4374/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.86,
+        "word": "Yáá",
+        "start": 0.0
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "161f7f27-3587-41f3-8a03-45254322d6b9",
+    "phrase_id": "5883013f-5ab5-482d-8b65-db7a92418a29",
+    "category_slug": "everyday_conversations",
+    "category_name": "Everyday Conversations",
+    "english": "No",
+    "igbo": "Mba",
+    "storage_key": "audio/ig/161f7f27-3587-41f3-8a03-45254322d6b9/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "N",
+        "start": 0.0
+      },
+      {
+        "end": 1.94,
+        "word": "mbá",
+        "start": 0.0
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "03c11acb-7da9-4579-8ebf-21d58ba2f6a4",
+    "phrase_id": "ee478a89-5861-49e9-b7ef-ca2d3d7ad9df",
+    "category_slug": "everyday_conversations",
+    "category_name": "Everyday Conversations",
+    "english": "I am sorry",
+    "igbo": "Gbaharam",
+    "storage_key": "audio/ig/03c11acb-7da9-4579-8ebf-21d58ba2f6a4/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 2.28,
+        "word": "Varam",
+        "start": 0.0
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "b4625270-889a-410f-8900-a07c8ec5a7db",
+    "phrase_id": "a3478c5d-5f54-416a-a83e-eb149821055e",
+    "category_slug": "everyday_conversations",
+    "category_name": "Everyday Conversations",
+    "english": "Excuse me",
+    "igbo": "Nyerem aka",
+    "storage_key": "audio/ig/b4625270-889a-410f-8900-a07c8ec5a7db/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.56,
+        "word": "Nyaregh",
+        "start": 0.0
+      },
+      {
+        "end": 1.56,
+        "word": "ma",
+        "start": 1.56
+      },
+      {
+        "end": 2.72,
+        "word": "akaa",
+        "start": 1.56
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "6ca67674-897f-4fc7-8039-73ae9dcec714",
+    "phrase_id": "4b69f0dd-b4bd-467f-b153-99c0464b9c07",
+    "category_slug": "everyday_conversations",
+    "category_name": "Everyday Conversations",
+    "english": "How much does this cost?",
+    "igbo": "Ego ole ka ihe a na-ere?",
+    "storage_key": "audio/ig/6ca67674-897f-4fc7-8039-73ae9dcec714/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.08,
+        "word": "Ẹgbọ",
+        "start": 0.0
+      },
+      {
+        "end": 1.42,
+        "word": "olẹ̀kan",
+        "start": 0.08
+      },
+      {
+        "end": 1.42,
+        "word": "yíà",
+        "start": 1.42
+      },
+      {
+        "end": 2.1,
+        "word": "náà",
+        "start": 1.42
+      },
+      {
+        "end": 3.9,
+        "word": "rẹ̀",
+        "start": 2.1
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "bf06e0da-b349-4cac-bbf9-b1a3aab6f536",
+    "phrase_id": "f364f309-3c7d-4e92-9d8a-231d4f8fe83c",
+    "category_slug": "everyday_conversations",
+    "category_name": "Everyday Conversations",
+    "english": "I need help",
+    "igbo": "A chọrọ m enyemaka",
+    "storage_key": "audio/ig/bf06e0da-b349-4cac-bbf9-b1a3aab6f536/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "A",
+        "start": 0.0
+      },
+      {
+        "end": 0.02,
+        "word": "chọrọ",
+        "start": 0.0
+      },
+      {
+        "end": 0.56,
+        "word": "mme",
+        "start": 0.02
+      },
+      {
+        "end": 2.62,
+        "word": "enyemaká",
+        "start": 0.56
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "5132da23-b7b8-47a0-8c02-349aaf4e6d67",
+    "phrase_id": "1852c882-9c63-4e18-bbc5-c1ee1b18357f",
+    "category_slug": "parties",
+    "category_name": "Parties",
+    "english": "Happy birthday to you",
+    "igbo": "Anuri diri gi maka ubochi amuru gi",
+    "storage_key": "audio/ig/5132da23-b7b8-47a0-8c02-349aaf4e6d67/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.5,
+        "word": "Anuridiri",
+        "start": 0.0
+      },
+      {
+        "end": 1.5,
+        "word": "dị",
+        "start": 1.5
+      },
+      {
+        "end": 1.54,
+        "word": "maka",
+        "start": 1.5
+      },
+      {
+        "end": 1.54,
+        "word": "obochi",
+        "start": 1.54
+      },
+      {
+        "end": 1.54,
+        "word": "a",
+        "start": 1.54
+      },
+      {
+        "end": 2.74,
+        "word": "mụrụ",
+        "start": 1.54
+      },
+      {
+        "end": 4.92,
+        "word": "dịghị",
+        "start": 2.74
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "b7695e84-c2f9-4481-b910-eece816328a4",
+    "phrase_id": "9038a5ca-1ce6-4fa4-97e6-d4b205705330",
+    "category_slug": "parties",
+    "category_name": "Parties",
+    "english": "Congratulations",
+    "igbo": "Ekele",
+    "storage_key": "audio/ig/b7695e84-c2f9-4481-b910-eece816328a4/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.14,
+        "word": "Ètí",
+        "start": 0.0
+      },
+      {
+        "end": 2.28,
+        "word": "ẹlẹ̀?",
+        "start": 1.14
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "f3bb98b4-c9ba-4a72-b1ce-fc2d9ac3eedc",
+    "phrase_id": "7411cc58-a8d7-4277-be4d-f63a4ea2c4d1",
+    "category_slug": "parties",
+    "category_name": "Parties",
+    "english": "Let's dance",
+    "igbo": "Ka anyị gbaa egwu",
+    "storage_key": "audio/ig/f3bb98b4-c9ba-4a72-b1ce-fc2d9ac3eedc/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Ka",
+        "start": 0.0
+      },
+      {
+        "end": 1.48,
+        "word": "yee gbah,",
+        "start": 0.0
+      },
+      {
+        "end": 3.14,
+        "word": "egwu",
+        "start": 1.48
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "c91f97f0-b9f9-4a9a-bf2f-8512bd887e23",
+    "phrase_id": "4bf804dd-1938-4b5b-a54f-9f91f9fba5ec",
+    "category_slug": "parties",
+    "category_name": "Parties",
+    "english": "The food is delicious",
+    "igbo": "Nri ahụ na-atọ ụtọ",
+    "storage_key": "audio/ig/c91f97f0-b9f9-4a9a-bf2f-8512bd887e23/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.86,
+        "word": "Nwụrụ",
+        "start": 0.0
+      },
+      {
+        "end": 0.86,
+        "word": "ya",
+        "start": 0.86
+      },
+      {
+        "end": 0.94,
+        "word": "wụn",
+        "start": 0.86
+      },
+      {
+        "end": 0.94,
+        "word": "na",
+        "start": 0.94
+      },
+      {
+        "end": 0.94,
+        "word": "atọ",
+        "start": 0.94
+      },
+      {
+        "end": 3.22,
+        "word": "utọọ",
+        "start": 0.94
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "613aa950-b19f-4c01-8cd4-c1c4ff3bedcf",
+    "phrase_id": "ad39a8a0-f3c2-4cb5-b660-77a67d5e5663",
+    "category_slug": "parties",
+    "category_name": "Parties",
+    "english": "I am having fun",
+    "igbo": "M na-ekpori ndụ",
+    "storage_key": "audio/ig/613aa950-b19f-4c01-8cd4-c1c4ff3bedcf/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.92,
+        "word": "Ụlọ",
+        "start": 0.0
+      },
+      {
+        "end": 1.4,
+        "word": "akpọdị",
+        "start": 0.92
+      },
+      {
+        "end": 2.62,
+        "word": "mdụ",
+        "start": 1.4
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "db0104ee-e3b9-43a8-82b1-47ec0fd99ef3",
+    "phrase_id": "2da155c5-2f4b-4417-a04d-78be153dfebf",
+    "category_slug": "parties",
+    "category_name": "Parties",
+    "english": "Thank you for inviting me",
+    "igbo": "Daalụ maka ịkpọ m",
+    "storage_key": "audio/ig/db0104ee-e3b9-43a8-82b1-47ec0fd99ef3/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Dar",
+        "start": 0.0
+      },
+      {
+        "end": 1.02,
+        "word": "lu",
+        "start": 0.0
+      },
+      {
+        "end": 1.34,
+        "word": "maka",
+        "start": 1.02
+      },
+      {
+        "end": 1.34,
+        "word": "ye",
+        "start": 1.34
+      },
+      {
+        "end": 1.98,
+        "word": "pọr",
+        "start": 1.34
+      },
+      {
+        "end": 3.3,
+        "word": "m",
+        "start": 1.98
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "e44d5d22-04e7-4e38-bcea-fb36c294fa53",
+    "phrase_id": "9eaa2930-eddd-4260-8711-354f2de6e5a3",
+    "category_slug": "parties",
+    "category_name": "Parties",
+    "english": "Can I get jollof rice please?",
+    "igbo": "Enwere m ike nweta osikapa jollof biko?",
+    "storage_key": "audio/ig/e44d5d22-04e7-4e38-bcea-fb36c294fa53/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.38,
+        "word": "Wọẹ̀rẹ̀",
+        "start": 0.0
+      },
+      {
+        "end": 1.38,
+        "word": "mìíke",
+        "start": 1.38
+      },
+      {
+        "end": 1.54,
+        "word": "nwetá",
+        "start": 1.38
+      },
+      {
+        "end": 1.54,
+        "word": "usíkapa",
+        "start": 1.54
+      },
+      {
+        "end": 4.42,
+        "word": "Jolove",
+        "start": 1.54
+      },
+      {
+        "end": 4.42,
+        "word": "Bickell",
+        "start": 4.42
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "b52a74c0-13e5-4860-aebb-bdc4c5b125b2",
+    "phrase_id": "7c2b2fa3-7ca6-41f0-a979-9fb6075e6cb3",
+    "category_slug": "parties",
+    "category_name": "Parties",
+    "english": "Happy New Year",
+    "igbo": "Ezi afọ ọhụrụ",
+    "storage_key": "audio/ig/b52a74c0-13e5-4860-aebb-bdc4c5b125b2/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Ezi",
+        "start": 0.0
+      },
+      {
+        "end": 0.96,
+        "word": "a",
+        "start": 0.0
+      },
+      {
+        "end": 1.06,
+        "word": "fọ́",
+        "start": 0.96
+      },
+      {
+        "end": 1.22,
+        "word": "ọwụrụ",
+        "start": 1.06
+      },
+      {
+        "end": 1.22,
+        "word": "n",
+        "start": 1.22
+      },
+      {
+        "end": 3.48,
+        "word": "'ọ̀n",
+        "start": 1.22
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "6fbdc189-c4ca-46f0-aee4-d58f9f60f73a",
+    "phrase_id": "8fe99b6e-510e-4dd8-8732-8cd092679670",
+    "category_slug": "parties",
+    "category_name": "Parties",
+    "english": "This party is amazing",
+    "igbo": "Ihe oriri a dị ịtụnanya",
+    "storage_key": "audio/ig/6fbdc189-c4ca-46f0-aee4-d58f9f60f73a/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Iye",
+        "start": 0.0
+      },
+      {
+        "end": 1.08,
+        "word": "oriri",
+        "start": 0.0
+      },
+      {
+        "end": 1.08,
+        "word": "adi",
+        "start": 1.08
+      },
+      {
+        "end": 1.08,
+        "word": "i",
+        "start": 1.08
+      },
+      {
+        "end": 1.18,
+        "word": "tun",
+        "start": 1.08
+      },
+      {
+        "end": 4.0,
+        "word": "anya",
+        "start": 1.18
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "3c14f0f9-ed6f-46f7-82f2-b7101de4f96f",
+    "phrase_id": "84942a1e-f084-428f-90d0-ef1eace4f3d0",
+    "category_slug": "parties",
+    "category_name": "Parties",
+    "english": "Let's celebrate",
+    "igbo": "Ka anyị mee mmemme",
+    "storage_key": "audio/ig/3c14f0f9-ed6f-46f7-82f2-b7101de4f96f/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Ka",
+        "start": 0.0
+      },
+      {
+        "end": 0.64,
+        "word": "anyime",
+        "start": 0.0
+      },
+      {
+        "end": 0.64,
+        "word": "a",
+        "start": 0.64
+      },
+      {
+        "end": 0.64,
+        "word": "m",
+        "start": 0.64
+      },
+      {
+        "end": 1.78,
+        "word": "ame",
+        "start": 0.64
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "fcfc0ffe-d06b-45c5-9a44-231b3211768f",
+    "phrase_id": "803a6f76-f0f6-4e24-aedb-653bd20ccc20",
+    "category_slug": "parties",
+    "category_name": "Parties",
+    "english": "Cheers",
+    "igbo": "Ekele",
+    "storage_key": "audio/ig/fcfc0ffe-d06b-45c5-9a44-231b3211768f/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.92,
+        "word": "Èkeleh",
+        "start": 0.0
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "f0f8d8e0-5213-452a-8297-ce5a8d6b8e7b",
+    "phrase_id": "50187919-b4cf-40bb-9ca9-2cdd2f3e0455",
+    "category_slug": "work",
+    "category_name": "Work",
+    "english": "Good morning everyone",
+    "igbo": "Saalachi onye bla",
+    "storage_key": "audio/ig/f0f8d8e0-5213-452a-8297-ce5a8d6b8e7b/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Sa",
+        "start": 0.0
+      },
+      {
+        "end": 0.96,
+        "word": "ala",
+        "start": 0.0
+      },
+      {
+        "end": 1.86,
+        "word": "shio",
+        "start": 0.96
+      },
+      {
+        "end": 2.1,
+        "word": "nye",
+        "start": 1.86
+      },
+      {
+        "end": 2.1,
+        "word": "blah",
+        "start": 2.1
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "617563fd-59fd-46a2-bd0b-3050e49a4af9",
+    "phrase_id": "97b6fef4-ddbb-4b70-83e1-a915d796be5c",
+    "category_slug": "work",
+    "category_name": "Work",
+    "english": "I have a meeting",
+    "igbo": "Enwere m nzukọ",
+    "storage_key": "audio/ig/617563fd-59fd-46a2-bd0b-3050e49a4af9/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "O",
+        "start": 0.0
+      },
+      {
+        "end": 1.58,
+        "word": "nwere",
+        "start": 0.0
+      },
+      {
+        "end": 3.14,
+        "word": "mụzụkọ?",
+        "start": 1.58
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "0c09aa19-f7de-41e5-a631-9ba23cb93375",
+    "phrase_id": "4bdfbd64-4bed-4482-ba1c-e5418dcd3c46",
+    "category_slug": "work",
+    "category_name": "Work",
+    "english": "I am busy",
+    "igbo": "Aa nọ m ọrụ",
+    "storage_key": "audio/ig/0c09aa19-f7de-41e5-a631-9ba23cb93375/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.1,
+        "word": "Àà",
+        "start": 0.0
+      },
+      {
+        "end": 0.1,
+        "word": "náà",
+        "start": 0.1
+      },
+      {
+        "end": 3.14,
+        "word": "mọ́rùn",
+        "start": 0.1
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "d17179b2-bcad-43df-a218-86912d3c540e",
+    "phrase_id": "f170d1e6-a7cc-454a-aa84-1d736a4463b6",
+    "category_slug": "work",
+    "category_name": "Work",
+    "english": "Can we talk later?",
+    "igbo": "Any nwere ike kwu okwu ma emechaa?",
+    "storage_key": "audio/ig/d17179b2-bcad-43df-a218-86912d3c540e/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.94,
+        "word": "Enyi",
+        "start": 0.0
+      },
+      {
+        "end": 1.06,
+        "word": "nwere",
+        "start": 0.94
+      },
+      {
+        "end": 1.16,
+        "word": "ike",
+        "start": 1.06
+      },
+      {
+        "end": 1.24,
+        "word": "kwu",
+        "start": 1.16
+      },
+      {
+        "end": 1.24,
+        "word": "okpuma",
+        "start": 1.24
+      },
+      {
+        "end": 4.08,
+        "word": "emecha",
+        "start": 1.24
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "04a87acd-a63b-4a23-8b0e-e3a625c43af2",
+    "phrase_id": "dc55316f-89fd-413f-9840-46c44cd56fea",
+    "category_slug": "work",
+    "category_name": "Work",
+    "english": "I finished the work",
+    "igbo": "Emechara m ọrụ ahụ",
+    "storage_key": "audio/ig/04a87acd-a63b-4a23-8b0e-e3a625c43af2/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.44,
+        "word": "Èmì",
+        "start": 0.0
+      },
+      {
+        "end": 1.44,
+        "word": "ṣara",
+        "start": 1.44
+      },
+      {
+        "end": 1.7,
+        "word": "mọ",
+        "start": 1.44
+      },
+      {
+        "end": 1.7,
+        "word": "ọrụ",
+        "start": 1.7
+      },
+      {
+        "end": 3.82,
+        "word": "àwọn",
+        "start": 1.7
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "0a2218fe-0386-429b-9314-ca0870bd9a51",
+    "phrase_id": "d01016b6-6380-4ab4-8356-532b61020aaf",
+    "category_slug": "work",
+    "category_name": "Work",
+    "english": "I need more time",
+    "igbo": "Achọrọ m oge ọzọ",
+    "storage_key": "audio/ig/0a2218fe-0386-429b-9314-ca0870bd9a51/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Àtọrọ",
+        "start": 0.0
+      },
+      {
+        "end": 1.2,
+        "word": "Mogi",
+        "start": 0.0
+      },
+      {
+        "end": 3.3,
+        "word": "ọzọ",
+        "start": 1.2
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "f83134bf-e10e-49b5-be8c-6d35fcf304df",
+    "phrase_id": "ccd4f6c8-428c-4ab8-aca0-50eed03df42e",
+    "category_slug": "work",
+    "category_name": "Work",
+    "english": "Well done",
+    "igbo": "Ị mere nke ọma",
+    "storage_key": "audio/ig/f83134bf-e10e-49b5-be8c-6d35fcf304df/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.8,
+        "word": "Ìmiri",
+        "start": 0.0
+      },
+      {
+        "end": 2.18,
+        "word": "nke",
+        "start": 1.8
+      },
+      {
+        "end": 2.8,
+        "word": "ọmá",
+        "start": 2.18
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "aefc1f10-54b9-4be9-9cd8-58869f63dac0",
+    "phrase_id": "e2d90d8d-3cb9-4c86-8f43-4208479d46f9",
+    "category_slug": "work",
+    "category_name": "Work",
+    "english": "Let's work together",
+    "igbo": "Ka anyị rụkọọ ọrụ ọnụ",
+    "storage_key": "audio/ig/aefc1f10-54b9-4be9-9cd8-58869f63dac0/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Ka",
+        "start": 0.0
+      },
+      {
+        "end": 0.06,
+        "word": "a",
+        "start": 0.0
+      },
+      {
+        "end": 0.06,
+        "word": "yin",
+        "start": 0.06
+      },
+      {
+        "end": 1.08,
+        "word": "yi",
+        "start": 0.06
+      },
+      {
+        "end": 1.34,
+        "word": "udukọ",
+        "start": 1.08
+      },
+      {
+        "end": 1.88,
+        "word": "ọrụ",
+        "start": 1.34
+      },
+      {
+        "end": 3.64,
+        "word": "ọrụ",
+        "start": 1.88
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "8d9ca393-79c5-4f46-b6ec-04c7dc1e2bf0",
+    "phrase_id": "9fbf8d77-4c65-475e-8f3a-dc11a0dd7bfe",
+    "category_slug": "work",
+    "category_name": "Work",
+    "english": "I am going to work",
+    "igbo": "M ga-arụ ọrụ",
+    "storage_key": "audio/ig/8d9ca393-79c5-4f46-b6ec-04c7dc1e2bf0/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "M",
+        "start": 0.0
+      },
+      {
+        "end": 0.0,
+        "word": "ga",
+        "start": 0.0
+      },
+      {
+        "end": 0.78,
+        "word": "arun",
+        "start": 0.0
+      },
+      {
+        "end": 2.54,
+        "word": "ọrụ",
+        "start": 0.78
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "26638d45-cb53-40df-aa19-81d3b1e01de9",
+    "phrase_id": "1c280599-a7be-4817-b2fb-5fff0a8dbe67",
+    "category_slug": "work",
+    "category_name": "Work",
+    "english": "See you at work",
+    "igbo": "Hụrụ gị n'ọrụ",
+    "storage_key": "audio/ig/26638d45-cb53-40df-aa19-81d3b1e01de9/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Wuru",
+        "start": 0.0
+      },
+      {
+        "end": 1.18,
+        "word": "gị",
+        "start": 0.0
+      },
+      {
+        "end": 1.9,
+        "word": "náà",
+        "start": 1.18
+      },
+      {
+        "end": 2.36,
+        "word": "rùn",
+        "start": 1.9
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "727bceca-7bf4-4407-ad1f-c56a78f65545",
+    "phrase_id": "e708a241-7b41-43eb-8d97-1a3a0118c58d",
+    "category_slug": "school",
+    "category_name": "School",
+    "english": "I am going to school",
+    "igbo": "Ana m aga ụlọ akwụkwọ",
+    "storage_key": "audio/ig/727bceca-7bf4-4407-ad1f-c56a78f65545/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "A",
+        "start": 0.0
+      },
+      {
+        "end": 0.0,
+        "word": "na",
+        "start": 0.0
+      },
+      {
+        "end": 0.68,
+        "word": "ama",
+        "start": 0.0
+      },
+      {
+        "end": 0.68,
+        "word": "a",
+        "start": 0.68
+      },
+      {
+        "end": 0.94,
+        "word": "gọọlọ",
+        "start": 0.68
+      },
+      {
+        "end": 3.06,
+        "word": "akwụkwọ",
+        "start": 0.94
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "a0133606-b34b-4f4d-b51b-b1baa630a479",
+    "phrase_id": "1185877d-1aee-4761-8438-66957c7be21f",
+    "category_slug": "school",
+    "category_name": "School",
+    "english": "I did my homework",
+    "igbo": "Emere m ihe omume ụlọ m",
+    "storage_key": "audio/ig/a0133606-b34b-4f4d-b51b-b1baa630a479/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.8,
+        "word": "Emerien",
+        "start": 0.0
+      },
+      {
+        "end": 0.86,
+        "word": "minye",
+        "start": 0.8
+      },
+      {
+        "end": 1.0,
+        "word": "ụmụ",
+        "start": 0.86
+      },
+      {
+        "end": 1.0,
+        "word": "ụlọ",
+        "start": 1.0
+      },
+      {
+        "end": 3.14,
+        "word": "ọmụ",
+        "start": 1.0
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "faa232fa-cc99-4a1f-9433-a662ffbf50a5",
+    "phrase_id": "e873a439-68d1-471a-8ee3-360799f092de",
+    "category_slug": "school",
+    "category_name": "School",
+    "english": "Can you help me study?",
+    "igbo": "Ị nwere ike inyere m aka ịgụ akwụkwọ?",
+    "storage_key": "audio/ig/faa232fa-cc99-4a1f-9433-a662ffbf50a5/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.18,
+        "word": "Ìnwere",
+        "start": 0.0
+      },
+      {
+        "end": 0.18,
+        "word": "i",
+        "start": 0.18
+      },
+      {
+        "end": 1.02,
+        "word": "kíìnyere",
+        "start": 0.18
+      },
+      {
+        "end": 1.3,
+        "word": "maka",
+        "start": 1.02
+      },
+      {
+        "end": 1.84,
+        "word": "igwà",
+        "start": 1.3
+      },
+      {
+        "end": 4.28,
+        "word": "púpọ̀",
+        "start": 1.84
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "26b5475e-ae2a-46d4-8a6a-e4f0f41a2c4f",
+    "phrase_id": "70176b5d-ad48-49c7-a3f9-52f5d57248fe",
+    "category_slug": "school",
+    "category_name": "School",
+    "english": "I passed my exam",
+    "igbo": "Agafere m ule m",
+    "storage_key": "audio/ig/26b5475e-ae2a-46d4-8a6a-e4f0f41a2c4f/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.92,
+        "word": "Àgá",
+        "start": 0.0
+      },
+      {
+        "end": 1.48,
+        "word": "fèèrè",
+        "start": 0.92
+      },
+      {
+        "end": 1.54,
+        "word": "m",
+        "start": 1.48
+      },
+      {
+        "end": 2.88,
+        "word": "ulèm",
+        "start": 1.54
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "5d21c758-b85a-4367-9471-78db4a7fe955",
+    "phrase_id": "e4e94dcd-004a-495e-8dd2-95821e54ba4c",
+    "category_slug": "school",
+    "category_name": "School",
+    "english": "My teacher is kind",
+    "igbo": "Onye nkuzi m nwere obiọma",
+    "storage_key": "audio/ig/5d21c758-b85a-4367-9471-78db4a7fe955/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.04,
+        "word": "Wonye",
+        "start": 0.0
+      },
+      {
+        "end": 0.8,
+        "word": "nkuzi",
+        "start": 0.04
+      },
+      {
+        "end": 1.0,
+        "word": "mwere",
+        "start": 0.8
+      },
+      {
+        "end": 1.0,
+        "word": "obi",
+        "start": 1.0
+      },
+      {
+        "end": 1.44,
+        "word": "ọma",
+        "start": 1.0
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "2c732577-a4bf-4e93-80e1-2c73656ce7a1",
+    "phrase_id": "e4640b7b-2abf-4bc4-a755-36c3840d9bac",
+    "category_slug": "school",
+    "category_name": "School",
+    "english": "I love learning",
+    "igbo": "Ọ na-amasị m ịmụta",
+    "storage_key": "audio/ig/2c732577-a4bf-4e93-80e1-2c73656ce7a1/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Ọ",
+        "start": 0.0
+      },
+      {
+        "end": 0.84,
+        "word": "na",
+        "start": 0.0
+      },
+      {
+        "end": 1.62,
+        "word": "amasị",
+        "start": 0.84
+      },
+      {
+        "end": 3.06,
+        "word": "mmìmụta",
+        "start": 1.62
+      },
+      {
+        "end": 3.06,
+        "word": "a",
+        "start": 3.06
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "33edf2a8-21b7-47cc-9998-a0babe2160c6",
+    "phrase_id": "f1212d71-47f3-4c40-800a-ff3f681c349b",
+    "category_slug": "school",
+    "category_name": "School",
+    "english": "What time is class?",
+    "igbo": "Kedu oge klas?",
+    "storage_key": "audio/ig/33edf2a8-21b7-47cc-9998-a0babe2160c6/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.28,
+        "word": "Kẹ̀dú",
+        "start": 0.0
+      },
+      {
+        "end": 2.62,
+        "word": "ogeh",
+        "start": 1.28
+      },
+      {
+        "end": 2.62,
+        "word": "class",
+        "start": 2.62
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "04d2662e-e857-446a-ae4d-3ebf5a671f91",
+    "phrase_id": "014c9702-b2e0-41aa-94eb-9869fd45c250",
+    "category_slug": "school",
+    "category_name": "School",
+    "english": "I need a pencil",
+    "igbo": "Achọrọ m pensụl",
+    "storage_key": "audio/ig/04d2662e-e857-446a-ae4d-3ebf5a671f91/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 2.04,
+        "word": "À chọrọ",
+        "start": 0.0
+      },
+      {
+        "end": 2.88,
+        "word": "em pensool",
+        "start": 2.04
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "2f734c3a-2520-4f8c-932f-1255ad6e4fde",
+    "phrase_id": "da696ca2-b02b-4476-8fd8-e8869b226648",
+    "category_slug": "school",
+    "category_name": "School",
+    "english": "Let's read together",
+    "igbo": "Ka anyị na-agụkọ ọnụ",
+    "storage_key": "audio/ig/2f734c3a-2520-4f8c-932f-1255ad6e4fde/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Ka",
+        "start": 0.0
+      },
+      {
+        "end": 0.14,
+        "word": "anyị",
+        "start": 0.0
+      },
+      {
+        "end": 0.14,
+        "word": "na",
+        "start": 0.14
+      },
+      {
+        "end": 0.92,
+        "word": "agụkọ",
+        "start": 0.14
+      },
+      {
+        "end": 0.92,
+        "word": "n",
+        "start": 0.92
+      },
+      {
+        "end": 2.72,
+        "word": "'ụlọ",
+        "start": 0.92
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "0ffdae24-99d2-4d01-acb9-83f24be2aaa4",
+    "phrase_id": "02f4e324-2a72-4bda-a301-5d408ca6c2f9",
+    "category_slug": "school",
+    "category_name": "School",
+    "english": "School is important",
+    "igbo": "Ụlọ akwụkwọ dị mkpa",
+    "storage_key": "audio/ig/0ffdae24-99d2-4d01-acb9-83f24be2aaa4/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.1,
+        "word": "Ụlọ",
+        "start": 0.0
+      },
+      {
+        "end": 0.88,
+        "word": "akwụkwọ",
+        "start": 0.1
+      },
+      {
+        "end": 0.88,
+        "word": "dị",
+        "start": 0.88
+      },
+      {
+        "end": 1.62,
+        "word": "mpagh",
+        "start": 0.88
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "f0dbc5d6-ccf3-4495-9d7c-335b23f7ff95",
+    "phrase_id": "5d682544-794d-4d7e-9274-aa5cb04166f2",
+    "category_slug": "parents",
+    "category_name": "Parents",
+    "english": "Good morning Mama",
+    "igbo": "Ututu oma mama",
+    "storage_key": "audio/ig/f0dbc5d6-ccf3-4495-9d7c-335b23f7ff95/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Ụtụtụ",
+        "start": 0.0
+      },
+      {
+        "end": 2.72,
+        "word": "ọmọ",
+        "start": 0.0
+      },
+      {
+        "end": 2.72,
+        "word": "amamá",
+        "start": 2.72
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "fa1418df-9efe-431e-9dd1-abe24937741f",
+    "phrase_id": "06a23450-f52c-4798-a473-85d321d06e4c",
+    "category_slug": "parents",
+    "category_name": "Parents",
+    "english": "Good morning Papa",
+    "igbo": "Ututu oma papa",
+    "storage_key": "audio/ig/fa1418df-9efe-431e-9dd1-abe24937741f/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.28,
+        "word": "Òtú",
+        "start": 0.0
+      },
+      {
+        "end": 1.94,
+        "word": "tí",
+        "start": 1.28
+      },
+      {
+        "end": 1.94,
+        "word": "ó",
+        "start": 1.94
+      },
+      {
+        "end": 1.94,
+        "word": "ma",
+        "start": 1.94
+      },
+      {
+        "end": 3.06,
+        "word": "papa",
+        "start": 1.94
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "40448b5b-7aa1-44d9-9fb0-48bfc58caeb7",
+    "phrase_id": "4e26bab2-bae7-4ecd-8941-e8455453599e",
+    "category_slug": "parents",
+    "category_name": "Parents",
+    "english": "I love you",
+    "igbo": "A hụrụ m gị n'anya",
+    "storage_key": "audio/ig/40448b5b-7aa1-44d9-9fb0-48bfc58caeb7/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.7,
+        "word": "Àwọn",
+        "start": 0.0
+      },
+      {
+        "end": 2.14,
+        "word": "òńgì",
+        "start": 1.7
+      },
+      {
+        "end": 3.22,
+        "word": "náà",
+        "start": 2.14
+      },
+      {
+        "end": 3.22,
+        "word": "ya",
+        "start": 3.22
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "4a43c9be-9b42-467e-a6ea-a6269d293691",
+    "phrase_id": "565ff621-7e46-4dae-a726-a60986228803",
+    "category_slug": "parents",
+    "category_name": "Parents",
+    "english": "I am hungry",
+    "igbo": "Agụụ na-agụ m",
+    "storage_key": "audio/ig/4a43c9be-9b42-467e-a6ea-a6269d293691/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.82,
+        "word": "Agwụ",
+        "start": 0.0
+      },
+      {
+        "end": 0.82,
+        "word": "na",
+        "start": 0.82
+      },
+      {
+        "end": 2.72,
+        "word": "agwụrụ",
+        "start": 0.82
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "b7e13c14-c4d7-4ec5-89e7-ec25f91b0d4d",
+    "phrase_id": "dbe611c1-a69d-4b6b-be80-e463491cb861",
+    "category_slug": "parents",
+    "category_name": "Parents",
+    "english": "Can I go outside?",
+    "igbo": "Enwere m ike ịpụ n'èzí?",
+    "storage_key": "audio/ig/b7e13c14-c4d7-4ec5-89e7-ec25f91b0d4d/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.24,
+        "word": "Enwere",
+        "start": 0.0
+      },
+      {
+        "end": 0.24,
+        "word": "nike",
+        "start": 0.24
+      },
+      {
+        "end": 0.92,
+        "word": "ipu",
+        "start": 0.24
+      },
+      {
+        "end": 1.22,
+        "word": "n",
+        "start": 0.92
+      },
+      {
+        "end": 3.56,
+        "word": "'èzí",
+        "start": 1.22
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "d6f58e00-23cb-4b86-a564-3819b398c237",
+    "phrase_id": "8b363a61-c757-475f-918c-ad610cc2bb8b",
+    "category_slug": "parents",
+    "category_name": "Parents",
+    "english": "I am home",
+    "igbo": "Anọ m n'ụlọ",
+    "storage_key": "audio/ig/d6f58e00-23cb-4b86-a564-3819b398c237/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "A",
+        "start": 0.0
+      },
+      {
+        "end": 1.26,
+        "word": "nọ̀",
+        "start": 0.0
+      },
+      {
+        "end": 1.34,
+        "word": "nnú",
+        "start": 1.26
+      },
+      {
+        "end": 2.46,
+        "word": "lọ́ọ̀",
+        "start": 1.34
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "ff0ddc6c-b3ae-4258-86e2-5f07574d2cbc",
+    "phrase_id": "5cb5c3b8-4fbe-4fac-a951-7ea6038ecae9",
+    "category_slug": "parents",
+    "category_name": "Parents",
+    "english": "Thank you Mama",
+    "igbo": "Daal mama",
+    "storage_key": "audio/ig/ff0ddc6c-b3ae-4258-86e2-5f07574d2cbc/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.96,
+        "word": "Dalama",
+        "start": 0.0
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "61b705e5-b4cf-463f-9702-17aecb4e74ed",
+    "phrase_id": "eae53f13-2cd9-457c-961d-7f6d941b8bdc",
+    "category_slug": "parents",
+    "category_name": "Parents",
+    "english": "Thank you Papa",
+    "igbo": "Daal papa",
+    "storage_key": "audio/ig/61b705e5-b4cf-463f-9702-17aecb4e74ed/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Dal",
+        "start": 0.0
+      },
+      {
+        "end": 2.46,
+        "word": "papa",
+        "start": 0.0
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "d9c02d6a-9da6-4f78-b7ca-1006ed5b9703",
+    "phrase_id": "4a6718a9-7e8b-4015-8dcc-357cfbdcfbe8",
+    "category_slug": "parents",
+    "category_name": "Parents",
+    "english": "I need money",
+    "igbo": "Achọrọ m ego",
+    "storage_key": "audio/ig/d9c02d6a-9da6-4f78-b7ca-1006ed5b9703/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "A",
+        "start": 0.0
+      },
+      {
+        "end": 0.96,
+        "word": "chọrọ",
+        "start": 0.0
+      },
+      {
+        "end": 0.96,
+        "word": "mme",
+        "start": 0.96
+      },
+      {
+        "end": 1.6,
+        "word": "ega",
+        "start": 0.96
+      },
+      {
+        "end": 2.88,
+        "word": "o?",
+        "start": 1.6
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "be486082-cc0c-4670-bd3e-58ddc977f02c",
+    "phrase_id": "d2f5e9e9-70c8-41c2-8ff6-0017c61cc2c0",
+    "category_slug": "parents",
+    "category_name": "Parents",
+    "english": "You are the best",
+    "igbo": "Ị bụ ọkachamma",
+    "storage_key": "audio/ig/be486082-cc0c-4670-bd3e-58ddc977f02c/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Bị",
+        "start": 0.0
+      },
+      {
+        "end": 0.32,
+        "word": "bụ",
+        "start": 0.0
+      },
+      {
+        "end": 1.14,
+        "word": "ọka",
+        "start": 0.32
+      },
+      {
+        "end": 1.32,
+        "word": "ca",
+        "start": 1.14
+      },
+      {
+        "end": 2.26,
+        "word": "ma?",
+        "start": 1.32
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "8b00f391-dbd5-49e0-95bc-041de349c243",
+    "phrase_id": "f823c9f5-d45c-4635-a51d-b47c487091fe",
+    "category_slug": "family",
+    "category_name": "Family",
+    "english": "This is my sister",
+    "igbo": "Nke a bụ nwanne m nwanyị",
+    "storage_key": "audio/ig/8b00f391-dbd5-49e0-95bc-041de349c243/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.12,
+        "word": "Èyí",
+        "start": 0.0
+      },
+      {
+        "end": 0.12,
+        "word": "tí",
+        "start": 0.12
+      },
+      {
+        "end": 1.18,
+        "word": "a",
+        "start": 0.12
+      },
+      {
+        "end": 1.28,
+        "word": "bú",
+        "start": 1.18
+      },
+      {
+        "end": 1.28,
+        "word": "wá",
+        "start": 1.28
+      },
+      {
+        "end": 1.38,
+        "word": "ní",
+        "start": 1.28
+      },
+      {
+        "end": 1.74,
+        "word": "wá",
+        "start": 1.38
+      },
+      {
+        "end": 3.56,
+        "word": "ní",
+        "start": 1.74
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "1dfc8515-8097-40c5-a09a-d2a9eb590c5b",
+    "phrase_id": "2dc112e3-e8c5-48d5-a915-d404ad4d1f32",
+    "category_slug": "family",
+    "category_name": "Family",
+    "english": "This is my brother",
+    "igbo": "Nke a bụ nwanne m nwoke",
+    "storage_key": "audio/ig/1dfc8515-8097-40c5-a09a-d2a9eb590c5b/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Nke",
+        "start": 0.0
+      },
+      {
+        "end": 0.04,
+        "word": "a",
+        "start": 0.0
+      },
+      {
+        "end": 0.04,
+        "word": "bụ",
+        "start": 0.04
+      },
+      {
+        "end": 1.04,
+        "word": "nwanne",
+        "start": 0.04
+      },
+      {
+        "end": 3.06,
+        "word": "nwokeh",
+        "start": 1.04
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "c769e54a-2533-42ff-9acf-575534070331",
+    "phrase_id": "7ee9b656-ccbb-4e1c-88fe-4c1693c4f36a",
+    "category_slug": "family",
+    "category_name": "Family",
+    "english": "This is my grandmother",
+    "igbo": "Nke a bụ nne nne m",
+    "storage_key": "audio/ig/c769e54a-2533-42ff-9acf-575534070331/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.04,
+        "word": "Ìmkàà",
+        "start": 0.0
+      },
+      {
+        "end": 0.82,
+        "word": "bún",
+        "start": 0.04
+      },
+      {
+        "end": 0.82,
+        "word": "neh",
+        "start": 0.82
+      },
+      {
+        "end": 0.98,
+        "word": "neh",
+        "start": 0.82
+      },
+      {
+        "end": 1.72,
+        "word": "em",
+        "start": 0.98
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "4f949a1b-092e-456f-8a2d-55677f064032",
+    "phrase_id": "6cc32831-0905-430f-b243-728cf2a38bae",
+    "category_slug": "family",
+    "category_name": "Family",
+    "english": "This is my grandfather",
+    "igbo": "Nke a bụ nna nna m",
+    "storage_key": "audio/ig/4f949a1b-092e-456f-8a2d-55677f064032/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Nke",
+        "start": 0.0
+      },
+      {
+        "end": 0.0,
+        "word": "a",
+        "start": 0.0
+      },
+      {
+        "end": 0.0,
+        "word": "bụ",
+        "start": 0.0
+      },
+      {
+        "end": 0.68,
+        "word": "na",
+        "start": 0.0
+      },
+      {
+        "end": 0.9,
+        "word": "ah",
+        "start": 0.68
+      },
+      {
+        "end": 2.96,
+        "word": "am",
+        "start": 0.9
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "bdb53dbe-4d29-430b-962a-eff812ba04bb",
+    "phrase_id": "c97ac6f5-8477-436b-89cc-b282278abad6",
+    "category_slug": "family",
+    "category_name": "Family",
+    "english": "We are family",
+    "igbo": "Anyị bụ ezinụlọ",
+    "storage_key": "audio/ig/bdb53dbe-4d29-430b-962a-eff812ba04bb/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 1.76,
+        "word": "Àyíbò",
+        "start": 0.0
+      },
+      {
+        "end": 1.76,
+        "word": "èzí",
+        "start": 1.76
+      },
+      {
+        "end": 3.22,
+        "word": "ń",
+        "start": 1.76
+      },
+      {
+        "end": 3.22,
+        "word": "lọ?",
+        "start": 3.22
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "8b7b28d8-7ec8-4009-83bc-7fe721d873b5",
+    "phrase_id": "6a5e035a-2e12-4805-b095-c7fbd888a406",
+    "category_slug": "family",
+    "category_name": "Family",
+    "english": "I miss you",
+    "igbo": "A na m atụ ụche gị",
+    "storage_key": "audio/ig/8b7b28d8-7ec8-4009-83bc-7fe721d873b5/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "A",
+        "start": 0.0
+      },
+      {
+        "end": 0.0,
+        "word": "na",
+        "start": 0.0
+      },
+      {
+        "end": 1.14,
+        "word": "amatú",
+        "start": 0.0
+      },
+      {
+        "end": 1.22,
+        "word": "uche",
+        "start": 1.14
+      },
+      {
+        "end": 3.64,
+        "word": "gien",
+        "start": 1.22
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "e27fa722-edf5-498e-ba04-b2e76a363d48",
+    "phrase_id": "9e592067-79de-41a6-aa41-5450c25747db",
+    "category_slug": "family",
+    "category_name": "Family",
+    "english": "Come and eat",
+    "igbo": "Bịa rie nri",
+    "storage_key": "audio/ig/e27fa722-edf5-498e-ba04-b2e76a363d48/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Gi",
+        "start": 0.0
+      },
+      {
+        "end": 0.82,
+        "word": "a",
+        "start": 0.0
+      },
+      {
+        "end": 1.58,
+        "word": "lè",
+        "start": 0.82
+      },
+      {
+        "end": 2.62,
+        "word": "eren",
+        "start": 1.58
+      },
+      {
+        "end": 2.62,
+        "word": "i?",
+        "start": 2.62
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "c2074297-6f58-4e5a-b3bb-b49374f8dbe9",
+    "phrase_id": "43c50ce9-eb57-41cb-acda-c64195a7134d",
+    "category_slug": "family",
+    "category_name": "Family",
+    "english": "Where is everyone?",
+    "igbo": "Ebee ka onye ọ bụla nọ?",
+    "storage_key": "audio/ig/c2074297-6f58-4e5a-b3bb-b49374f8dbe9/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.72,
+        "word": "Ẹ̀bẹ́",
+        "start": 0.0
+      },
+      {
+        "end": 1.02,
+        "word": "ka",
+        "start": 0.72
+      },
+      {
+        "end": 1.18,
+        "word": "onye",
+        "start": 1.02
+      },
+      {
+        "end": 1.18,
+        "word": "ọ",
+        "start": 1.18
+      },
+      {
+        "end": 1.68,
+        "word": "bụla",
+        "start": 1.18
+      },
+      {
+        "end": 3.22,
+        "word": "náà",
+        "start": 1.68
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "54ba4d16-f047-433f-9ab7-f227d24e18c2",
+    "phrase_id": "d042ab9e-c676-4e4f-b478-2da3c46815cd",
+    "category_slug": "family",
+    "category_name": "Family",
+    "english": "Let's pray together",
+    "igbo": "Ka anyị kpekọ ekpere ọnụ",
+    "storage_key": "audio/ig/54ba4d16-f047-433f-9ab7-f227d24e18c2/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Ka",
+        "start": 0.0
+      },
+      {
+        "end": 0.0,
+        "word": "anyị",
+        "start": 0.0
+      },
+      {
+        "end": 0.76,
+        "word": "pẹ́pọ̀",
+        "start": 0.0
+      },
+      {
+        "end": 1.1,
+        "word": "ẹ̀pẹrẹ",
+        "start": 0.76
+      },
+      {
+        "end": 4.34,
+        "word": "ọ̀nà",
+        "start": 1.1
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "43043452-808a-4534-b743-7c1aa92493df",
+    "phrase_id": "e3f32fa3-a76d-4eea-854c-0640334563d6",
+    "category_slug": "family",
+    "category_name": "Family",
+    "english": "Family is everything",
+    "igbo": "Ezinụlọ bụ ihe niile",
+    "storage_key": "audio/ig/43043452-808a-4534-b743-7c1aa92493df/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.18,
+        "word": "Èzínú",
+        "start": 0.0
+      },
+      {
+        "end": 1.06,
+        "word": "lọ́bùyè",
+        "start": 0.18
+      },
+      {
+        "end": 1.06,
+        "word": "ní",
+        "start": 1.06
+      },
+      {
+        "end": 3.14,
+        "word": "Ilé",
+        "start": 1.06
+      },
+      {
+        "end": 3.14,
+        "word": "ì",
+        "start": 3.14
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "7c043f12-4080-405b-879d-9df943eed039",
+    "phrase_id": "53944f8a-bfb0-43f7-9e82-b278a75e6139",
+    "category_slug": "traveling_back_home",
+    "category_name": "Traveling Back Home",
+    "english": "I am going to Nigeria",
+    "igbo": "A na m aga Naija",
+    "storage_key": "audio/ig/7c043f12-4080-405b-879d-9df943eed039/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "A",
+        "start": 0.0
+      },
+      {
+        "end": 0.0,
+        "word": "na",
+        "start": 0.0
+      },
+      {
+        "end": 0.08,
+        "word": "amagha",
+        "start": 0.0
+      },
+      {
+        "end": 3.48,
+        "word": "n ejaa",
+        "start": 0.08
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "ce3b5705-7d61-4b9e-af5d-7573c4675955",
+    "phrase_id": "b904ad73-1f07-4d6e-8ee3-36fbdb170c34",
+    "category_slug": "traveling_back_home",
+    "category_name": "Traveling Back Home",
+    "english": "I missed Nigeria",
+    "igbo": "Agbaghara m Naija",
+    "storage_key": "audio/ig/ce3b5705-7d61-4b9e-af5d-7573c4675955/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.86,
+        "word": "Agbagarama",
+        "start": 0.0
+      },
+      {
+        "end": 0.92,
+        "word": "náà",
+        "start": 0.86
+      },
+      {
+        "end": 1.76,
+        "word": "náà",
+        "start": 0.92
+      },
+      {
+        "end": 3.22,
+        "word": "jà",
+        "start": 1.76
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "90a13d9b-ddca-4fc8-954a-42d2fa05d218",
+    "phrase_id": "5f16a642-68ad-46a5-bfe5-94afd0581100",
+    "category_slug": "traveling_back_home",
+    "category_name": "Traveling Back Home",
+    "english": "The weather is hot",
+    "igbo": "Ihu igwe dị ọkụ",
+    "storage_key": "audio/ig/90a13d9b-ddca-4fc8-954a-42d2fa05d218/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.82,
+        "word": "Ìwú",
+        "start": 0.0
+      },
+      {
+        "end": 1.66,
+        "word": "ìgwè",
+        "start": 0.82
+      },
+      {
+        "end": 3.3,
+        "word": "díọ̀kù",
+        "start": 1.66
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "034a3f01-4ed7-4fce-b4f7-afedfdc61895",
+    "phrase_id": "1ebf68d6-c60f-4489-b38e-654bf007bd8d",
+    "category_slug": "traveling_back_home",
+    "category_name": "Traveling Back Home",
+    "english": "The food is different here",
+    "igbo": "Nri dị iche ebe a",
+    "storage_key": "audio/ig/034a3f01-4ed7-4fce-b4f7-afedfdc61895/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.76,
+        "word": "Inyi",
+        "start": 0.0
+      },
+      {
+        "end": 1.94,
+        "word": "ngi",
+        "start": 0.76
+      },
+      {
+        "end": 2.62,
+        "word": "iche",
+        "start": 1.94
+      },
+      {
+        "end": 2.62,
+        "word": "i",
+        "start": 2.62
+      },
+      {
+        "end": 2.62,
+        "word": "ba",
+        "start": 2.62
+      },
+      {
+        "end": 2.96,
+        "word": "a",
+        "start": 2.62
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "3d6ce317-7f84-47d6-b538-c50e21a72ab0",
+    "phrase_id": "0458237d-f262-4210-ac2e-0982edd7c648",
+    "category_slug": "traveling_back_home",
+    "category_name": "Traveling Back Home",
+    "english": "I want to see my family",
+    "igbo": "Achọrọ m ịhụ ezinụlọ m",
+    "storage_key": "audio/ig/3d6ce317-7f84-47d6-b538-c50e21a72ab0/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "A",
+        "start": 0.0
+      },
+      {
+        "end": 1.2,
+        "word": "chọrọ",
+        "start": 0.0
+      },
+      {
+        "end": 1.74,
+        "word": "mìí",
+        "start": 1.2
+      },
+      {
+        "end": 3.3,
+        "word": "nwé",
+        "start": 1.74
+      },
+      {
+        "end": 3.3,
+        "word": "zínú",
+        "start": 3.3
+      },
+      {
+        "end": 3.9,
+        "word": "lọ́rùn",
+        "start": 3.3
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "a6d072b3-93f4-4e58-9d29-789963dd3a55",
+    "phrase_id": "8da6e431-d329-4135-a69d-47efa91bf4ee",
+    "category_slug": "traveling_back_home",
+    "category_name": "Traveling Back Home",
+    "english": "How far is the market?",
+    "igbo": "Ebee ka ahịa dị?",
+    "storage_key": "audio/ig/a6d072b3-93f4-4e58-9d29-789963dd3a55/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.1,
+        "word": "Èbẹ̀",
+        "start": 0.0
+      },
+      {
+        "end": 1.78,
+        "word": "káá",
+        "start": 0.1
+      },
+      {
+        "end": 3.4,
+        "word": "yá",
+        "start": 1.78
+      },
+      {
+        "end": 3.4,
+        "word": "dí",
+        "start": 3.4
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "97c6c4b0-6e08-4b85-9a4b-f46cce329c62",
+    "phrase_id": "cdb4791e-57c7-4c4c-bfb7-5f838ebe4668",
+    "category_slug": "traveling_back_home",
+    "category_name": "Traveling Back Home",
+    "english": "Take me home",
+    "igbo": "Kpọọla m ụlọ",
+    "storage_key": "audio/ig/97c6c4b0-6e08-4b85-9a4b-f46cce329c62/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.72,
+        "word": "Bọ́ọ́lá",
+        "start": 0.0
+      },
+      {
+        "end": 0.72,
+        "word": "ń",
+        "start": 0.72
+      },
+      {
+        "end": 0.72,
+        "word": "mú",
+        "start": 0.72
+      },
+      {
+        "end": 1.62,
+        "word": "lọ́",
+        "start": 0.72
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "4c47772c-ffed-4ff5-9f9c-ab53ebac7ca6",
+    "phrase_id": "57ad3903-a1bb-42cd-ac7d-688966caba81",
+    "category_slug": "traveling_back_home",
+    "category_name": "Traveling Back Home",
+    "english": "I am happy to be back",
+    "igbo": "Obi dị m ụtọ ịlaghachi azụ",
+    "storage_key": "audio/ig/4c47772c-ffed-4ff5-9f9c-ab53ebac7ca6/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.0,
+        "word": "Ó",
+        "start": 0.0
+      },
+      {
+        "end": 1.2,
+        "word": "bígbìmù",
+        "start": 0.0
+      },
+      {
+        "end": 1.26,
+        "word": "òtò",
+        "start": 1.2
+      },
+      {
+        "end": 1.66,
+        "word": "iláà",
+        "start": 1.26
+      },
+      {
+        "end": 3.82,
+        "word": "àti",
+        "start": 1.66
+      },
+      {
+        "end": 3.82,
+        "word": "azùn",
+        "start": 3.82
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "0065a4d5-871c-4f21-a16f-f25c67a08474",
+    "phrase_id": "4c1f272f-1def-4267-9d29-7980096fa8b5",
+    "category_slug": "traveling_back_home",
+    "category_name": "Traveling Back Home",
+    "english": "Nigeria is beautiful",
+    "igbo": "Naija mara mma",
+    "storage_key": "audio/ig/0065a4d5-871c-4f21-a16f-f25c67a08474/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.18,
+        "word": "Náà",
+        "start": 0.0
+      },
+      {
+        "end": 0.8,
+        "word": "ìjà",
+        "start": 0.18
+      },
+      {
+        "end": 2.72,
+        "word": "máràmà",
+        "start": 0.8
+      }
+    ]
+  },
+  {
+    "phrase_text_id": "bed37810-387f-491c-9b23-51aa2019ec4f",
+    "phrase_id": "e9cd0389-140c-46bb-9e08-5c9754088d35",
+    "category_slug": "traveling_back_home",
+    "category_name": "Traveling Back Home",
+    "english": "I will come back soon",
+    "igbo": "Aga m alaghachi ngwa ngwa",
+    "storage_key": "audio/ig/bed37810-387f-491c-9b23-51aa2019ec4f/4e6bc86c-df7d-4366-b8f9-687b53618e0a/v001.m4a",
+    "word_timestamps": [
+      {
+        "end": 0.9,
+        "word": "Àgàmá",
+        "start": 0.0
+      },
+      {
+        "end": 0.9,
+        "word": "láàtí",
+        "start": 0.9
+      },
+      {
+        "end": 1.96,
+        "word": "ọ̀gwàmgwà",
+        "start": 0.9
+      }
+    ]
+  }
+]
