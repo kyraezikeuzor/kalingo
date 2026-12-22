@@ -3,6 +3,6 @@
 <plist version="1.0">
 <dict>
     <key>NSMicrophoneUsageDescription</key>
-    <string>We use your microphone for pronunciation practice.</string>
+    <string>Record yourself saying a phrase and compare it with the lesson. Recordings stay on this device and are deleted afterwards.</string>
 </dict>
 </plist>
