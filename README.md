@@ -17,7 +17,7 @@ Open `Kalingo.swiftpm` in Xcode and run it. iOS 16 or later.
 | `Kalingo.swiftpm/Features` | Screens |
 | `tools/CoreTests` | Tests and the pronunciation benchmark |
 | `marketing` | App Store images, screenshots and listing text |
-| `docs` | Content questions, pronunciation findings, screenshots |
+| `docs` | Content questions and pronunciation findings |
 
 ## Common tasks
 

@@ -31,7 +31,7 @@ struct OnboardingView: View {
             if step == .welcome { HomeScene(part: .morning, horizon: 0.5, flowers: false).ignoresSafeArea() }
         }
         .onAppear {
-            name = app.state.birdName
+            name = app.state.birdName.isEmpty ? "Kal" : app.state.birdName
             time = Calendar.current.date(bySettingHour: app.state.reminder.hour, minute: app.state.reminder.minute, second: 0, of: Date()) ?? Date()
         }
     }

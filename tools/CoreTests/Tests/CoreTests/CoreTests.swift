@@ -209,11 +209,11 @@ final class ReminderTests: XCTestCase {
         var r = ReminderSettings()
         r.hour = 19
         let now = at("2026-01-05 10:00")
-        let plan = ReminderPlanner.plan(r, birdName: "Ada", doneToday: false, at: now)
+        let plan = ReminderPlanner.plan(r, birdName: "Kal", doneToday: false, at: now)
         XCTAssertEqual(plan.count, 30)
         XCTAssertEqual(Set(plan.map(\.id)).count, 30)
         XCTAssertEqual(plan[0].id, "kalingo.daily.2026-01-05")
-        XCTAssertEqual(plan[0].title, "Ada")
+        XCTAssertEqual(plan[0].title, "Kal")
         XCTAssertNil(plan[0].when.timeZone)
         XCTAssertEqual(ReminderPlanner.plan(r, birdName: "", doneToday: true, at: now)[0].id, "kalingo.daily.2026-01-06")
         XCTAssertEqual(ReminderPlanner.plan(r, birdName: "", doneToday: false, at: at("2026-01-05 19:00"))[0].id, "kalingo.daily.2026-01-06")
@@ -240,18 +240,18 @@ final class PersistenceTests: XCTestCase {
     func testDamagedFileFallsBackToBackup() throws {
         let file = temporary()
         var s = ProgressState()
-        s.birdName = "Ada"
+        s.birdName = "Kal"
         try file.save(s)
         s.xp = 5
         try file.save(s)
         try Data("{broken".utf8).write(to: file.url)
-        XCTAssertEqual(file.load().birdName, "Ada")
+        XCTAssertEqual(file.load().birdName, "Kal")
         try file.save(s) // must not copy the broken file over the good backup
         XCTAssertEqual(file.load().xp, 5)
     }
     func testOlderSavesWithMissingFieldsStillLoad() throws {
-        let s = try JSONDecoder().decode(ProgressState.self, from: Data(#"{"birdName":"Ada","xp":40}"#.utf8))
-        XCTAssertEqual(s.birdName, "Ada")
+        let s = try JSONDecoder().decode(ProgressState.self, from: Data(#"{"birdName":"Kal","xp":40}"#.utf8))
+        XCTAssertEqual(s.birdName, "Kal")
         XCTAssertEqual(s.reminder, ReminderSettings())
     }
 }

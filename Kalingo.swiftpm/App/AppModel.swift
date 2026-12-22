@@ -186,7 +186,7 @@ final class AppModel: ObservableObject {
         if d.object(forKey: "demoLearned") != nil {
             var s = ProgressState()
             s.onboardingDone = true
-            s.birdName = "Ada"
+            s.birdName = "Kal"
             s.reminder.enabled = false
             let n = d.integer(forKey: "demoLearned"), base = Date().addingTimeInterval(clockShift)
             for (i, p) in library.phrases.prefix(n).enumerated() {
